@@ -1,4 +1,4 @@
-Welcome to the wiki.# Configuration Internals
+# Configuration Internals
 
 ## Keyring
 

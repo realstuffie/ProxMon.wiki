@@ -1,4 +1,4 @@
-Welcome to the wiki.# Developer Setup
+# Developer Setup
 
 ## QML module packaging
 

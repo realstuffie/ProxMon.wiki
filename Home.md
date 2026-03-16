@@ -9,4 +9,4 @@ Welcome to the ProxMon developer wiki. This wiki covers internal implementation 
 - [API & Privileges](API-and-Privileges) — Proxmox token setup and privilege separation
 - [Configuration Internals](Configuration-Internals) — Keyring, config tab behaviour, notifications
 - [UI Internals](UI-Internals) — Panel view, expanded view, developer mode
-- [Known Issues & Planned Features](Known Issues & Planned Features) — Bugs, limitations, roadmap
+- [Known Issues & Planned Features](Known-Issues-&-Planned-Features:) — Bugs, limitations, roadmap

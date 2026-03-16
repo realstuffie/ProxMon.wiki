@@ -4,8 +4,7 @@ Welcome to the wiki.# Configuration Internals
 
 ProxMon stores the API token secret in the system keyring via qtkeychain. The keyring backend is selected automatically — KWallet on KDE, libsecret on GNOME.
 
-The secret is keyed by `apiTokenSecret:tokenId@host:port`. Removing and re-adding the widget creates a new applet instance and clears all config and keyring entries.
-
+The secret is keyed by `apiTokenSecret:tokenId@host:port`. Removing and re-adding the widget, Kwallet keys are auto detected and loaded Automatically 
 ## Connection tab
 
 | Field | Notes |

@@ -26,4 +26,3 @@ Revert with `sudo aa-enforce plasmashell`.
 - [ ] Resource usage graphs
 - [ ] Storage monitoring
 - [ ] Backup status
-- [ ] KDE Plasma 5 compatible version

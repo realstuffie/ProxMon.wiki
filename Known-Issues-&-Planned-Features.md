@@ -2,7 +2,7 @@
 
 ## Known issues
   - Multi-host auth failures can be caused by stale or duplicate KWallet entries.                                                                                                                             
-  - Token ID casing matters. VE_Monitor and VE_MONITOR become different key names.                                                                                                                            
+  - Token ID casing matters.                                                                                                                     
   - If multiple keys exist for the same host/token with different casing or malformed names, ProxMon may load the wrong secret and return 401.
   - Fix by deleting old KWallet entries, standardizing on one exact token ID casing, and re-adding only the canonical key.                                                                                    
                                              

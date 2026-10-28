@@ -1,8 +1,8 @@
 # Configuration Internals
 
 ## Keyring
-ProxMon stores the API token secret in the system keyring via qtkeychain. The keyring backend is selected automatically — KWallet on KDE, libsecret on GNOME.
-The secret is keyed by `apiTokenSecret:tokenId@host:port`. Removing and re-adding the widget, Kwallet keys are auto detected and loaded automatically.
+ProxMon stores API and PBS token secrets in the system keyring through QtKeychain. QtKeychain picks the backend, which is KWallet on Plasma and the Secret Service when KWallet is missing. The Keyring tab can switch to KeePassXC through the Secret Service, see [Using KeePassXC](Using-KeePassXC).
+Secrets are keyed by `apiTokenSecret:tokenId@host:port` and `pbsTokenSecret:tokenId@host:port`. When the configuration is empty, for example after removing and re-adding the widget, ProxMon lists those keys in the keyring and restores the endpoints from them. This works with KWallet and KeePassXC.
 
 ## Connection tab
 | Field | Notes |
@@ -14,7 +14,10 @@ The secret is keyed by `apiTokenSecret:tokenId@host:port`. Removing and re-addin
 | Update Keyring | Migrates new secret into keyring |
 | Forget | Clears secret field only, does not delete keyring entry |
 | Refresh Interval | Update frequency in seconds (default: 30) |
-| Ignore SSL | Enable for self-signed certificates |
+| Ignore SSL | Skips certificate verification. Prefer a trusted certificate below |
+| Trusted certificate | PEM text or a file path, usually `/etc/pve/pve-root-ca.pem`. Fixes issuer trust, but the host must still match a name or IP in the certificate |
+
+The other tabs and every option are listed in the [Configuration reference](Configuration-Reference).
 
 ## Behavior tab
 

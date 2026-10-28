@@ -55,3 +55,13 @@ rm -f ~/.local/share/icons/hicolor/scalable/apps/proxmox-monitor.svg
 rm -f ~/.local/share/icons/hicolor/scalable/apps/lxc.svg
 rm -rf ~/.config/proxmox-plasmoid/
 ```
+
+## Running the unit tests
+
+Build and run the native Qt tests separately from the production plugin build:
+
+```bash
+cmake -S contents/lib -B build-tests -DPROXMON_BUILD_TESTS=ON -DCMAKE_BUILD_TYPE=Debug
+cmake --build build-tests --parallel
+ctest --test-dir build-tests --output-on-failure
+```

@@ -1,12 +1,21 @@
-# ProxMon Developer Wiki
+# ProxMon Wiki
 
-Welcome to the ProxMon developer wiki. This wiki covers internal implementation details, development environment setup, and known issues. For user-facing documentation see the [README](https://github.com/realstuffie/ProxMon).
+ProxMon shows your Proxmox VE servers in the KDE Plasma panel. This wiki holds the guides. The [README](https://github.com/realstuffie/ProxMon) has the overview and the quick start.
 
-## Pages
+## Using ProxMon
 
-- [Developer Setup](Developer-Setup) — QML module packaging, build output, install layout
-- [QML Linting](QML-Linting) — Setting up qmllint for development
-- [API & Privileges](API‐and‐Privileges) — Proxmox token setup and privilege separation
-- [Configuration Internals](Configuration-Internals) — Keyring, config tab behaviour, notifications
-- [UI Internals](UI-Internals) — Panel view, expanded view, developer mode
-- [Known Issues & Planned Features](Known-Issues-&-Planned-Features) — Bugs, limitations, roadmap
+- [Installation](Installation): the Ubuntu PPA, `install.sh`, upgrading and uninstalling
+- [Proxmox Setup](Proxmox-Setup): API token, permissions and Proxmox Backup Server
+- [Configuration reference](Configuration-Reference): what each settings tab controls
+- [Using KeePassXC](Using-KeePassXC): store token secrets in KeePassXC instead of KWallet
+- [Security model](Security-Model): where secrets live and what ProxMon does not protect against
+- [Troubleshooting](Troubleshooting): connection errors, icons, logs and known limits
+
+## Developing
+
+- [Developer Setup](Developer-Setup): QML module packaging, build output, install layout, unit tests
+- [QML Linting](QML-Linting): setting up qmllint
+- [API & Privileges](API‐and‐Privileges): token format and privilege separation
+- [Configuration Internals](Configuration-Internals): keyring, config tab behaviour, notifications
+- [UI Internals](UI-Internals): panel view, expanded view, developer mode
+- [Known Issues & Planned Features](Known-Issues-&-Planned-Features): bugs, limitations, roadmap
